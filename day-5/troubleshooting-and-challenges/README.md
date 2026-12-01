@@ -1,6 +1,6 @@
 # Kubernetes / OpenShift Troubleshooting Lab
 
-This lab contains 8 deliberately broken manifests for troubleshooting practice.
+This lab contains 6 deliberately broken manifests for troubleshooting practice.
 
 ## Learner setup
 
@@ -45,5 +45,3 @@ Then investigate!
     04 ?
     05 ?
     06 ?
-    07 ?
-    08 ?
